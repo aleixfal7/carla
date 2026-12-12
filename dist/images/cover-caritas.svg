@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <defs>
+    <linearGradient id="car-bg" x1="0" y1="0" x2="1200" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6F6"/>
+      <stop offset="100%" stop-color="#EEDCDF"/>
+    </linearGradient>
+    <filter id="ban-sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="10" dy="18" stdDeviation="16" flood-color="#5a0616" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="840" fill="url(#car-bg)"/>
+
+  <!-- Three vertical street banners composition -->
+  <g filter="url(#ban-sh)">
+    <rect x="650" y="100" width="125" height="580" rx="14" fill="#5a0616"/>
+    <rect x="815" y="140" width="125" height="540" rx="14" fill="#8C1D30"/>
+    <rect x="980" y="100" width="125" height="580" rx="14" fill="#FFFFFF" stroke="#5a0616" stroke-width="3"/>
+    <circle cx="712" cy="210" r="24" fill="#FAF8F5" opacity="0.9"/>
+    <circle cx="877" cy="250" r="24" fill="#FAF8F5" opacity="0.9"/>
+    <circle cx="1042" cy="210" r="24" fill="#5a0616"/>
+  </g>
+
+  <text x="100" y="210" font-family="monospace" font-size="20" fill="#5a0616" letter-spacing="4">DISSENY EXTERIOR · CARRER</text>
+  <text x="100" y="340" font-family="Georgia, serif" font-size="96" font-weight="bold" fill="#5a0616">Banderoles</text>
+  <text x="100" y="445" font-family="Georgia, serif" font-style="italic" font-size="96" fill="#5a0616">Càritas</text>
+  <text x="100" y="535" font-family="sans-serif" font-size="24" fill="#4A4540">Sensibilització urbana i suport visual</text>
+  <rect x="100" y="610" width="280" height="46" rx="23" fill="#5a0616"/>
+  <text x="240" y="639" text-anchor="middle" font-family="monospace" font-size="16" fill="#FAF8F5" letter-spacing="2">TREBALL EXTRA · OOH</text>
+</svg>

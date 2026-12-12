@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-alabaster: #FAF8F5;
+  --color-sand: #F2EFE9;
+  --color-ink: #171614;
+  --color-muted: #6B665E;
+  --color-bordeaux: #5a0616;
+  --color-terracotta: #8A1C30;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8F5;
+    color: #171614;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle paper grain overlay for editorial warmth */
+.editorial-grain {
+  background-image: radial-gradient(rgba(90, 6, 22, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Hide scrollbars cleanly in horizontal galleries */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print / Save-as-PDF styles for Carla's interactive CV */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #171614 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  #cv {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

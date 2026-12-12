@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <defs>
+    <linearGradient id="pir-bg" x1="0" y1="0" x2="1200" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#EFF3F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#pir-bg)"/>
+  <rect x="36" y="36" width="1128" height="768" rx="28" stroke="#5a0616" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Official 3-Mountain Logo from ELS PIRINEUS Manual de Marca -->
+  <g transform="translate(300, 120)">
+    <polygon points="0,330 165,65 330,330" fill="#9AAAA3" opacity="0.92"/>
+    <polygon points="140,330 300,10 460,330" fill="#CED5CF" opacity="0.92"/>
+    <polygon points="270,330 435,65 600,330" fill="#A7B5A1" opacity="0.92"/>
+    <text x="300" y="395" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="68" fill="#075055" letter-spacing="2">ELS PIRINEUS</text>
+  </g>
+
+  <line x1="260" y1="560" x2="940" y2="560" stroke="#5a0616" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <text x="600" y="635" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#5a0616">Place Branding Els Pirineus</text>
+  <text x="600" y="692" text-anchor="middle" font-family="monospace" font-size="20" fill="#075055" letter-spacing="3">BRIEF · LOGOTIP · MANUAL DE MARCA · CARTELLS PIRINEUS</text>
+  <text x="600" y="742" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#6B665E">«A prop de casa» — 4 entregables integrats</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <defs>
+    <linearGradient id="bg-extra" x1="0" y1="0" x2="1200" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6EFF0"/>
+      <stop offset="100%" stop-color="#E7D4D8"/>
+    </linearGradient>
+    <filter id="extra-sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#5a0616" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="840" fill="url(#bg-extra)"/>
+  <circle cx="180" cy="140" r="240" fill="#5a0616" opacity="0.08"/>
+
+  <!-- Folder shape in deep granate -->
+  <path d="M90 125 C90 108 104 94 121 94 L390 94 C410 94 426 108 438 124 L465 158 L1080 158 C1097 158 1110 171 1110 188 L1110 725 C1110 742 1097 756 1080 756 L120 756 C103 756 90 742 90 725 Z" fill="#5a0616" filter="url(#extra-sh)"/>
+  <rect x="135" y="198" width="930" height="512" rx="16" stroke="#FAF8F5" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <text x="175" y="258" font-family="monospace" font-size="20" fill="#F2D7DC" letter-spacing="5">CARPETA 02 · CAMPANYES &amp; ENCÀRRECS</text>
+  <line x1="175" y1="286" x2="1025" y2="286" stroke="#FAF8F5" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <text x="175" y="425" font-family="Georgia, serif" font-size="108" fill="#FAF8F5" font-weight="bold">Treballs</text>
+  <text x="175" y="535" font-family="Georgia, serif" font-style="italic" font-size="108" fill="#F2D7DC">Extra</text>
+
+  <text x="175" y="618" font-family="sans-serif" font-size="24" fill="#F2D7DC" opacity="0.9">Benetton · Càritas · Revista VIBAZ · Idilia · Milfshakes</text>
+
+  <rect x="175" y="648" width="230" height="44" rx="22" fill="#FAF8F5"/>
+  <text x="290" y="676" text-anchor="middle" font-family="monospace" font-size="17" fill="#5a0616" font-weight="bold" letter-spacing="2">05 PROJECTES ↗</text>
+
+  <!-- Minimalist star/spark accent -->
+  <g transform="translate(930, 620)">
+    <circle cx="0" cy="0" r="56" stroke="#FAF8F5" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="24" fill="#FAF8F5" opacity="0.2"/>
+    <circle cx="0" cy="0" r="8" fill="#FAF8F5"/>
+  </g>
+</svg>
