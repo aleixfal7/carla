@@ -93,9 +93,9 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     fullName: 'Carla Gascó Brull',
     shortName: 'Carla Gascó',
     degree: {
-      ca: '2n any de Publicitat, Relacions Públiques i Màrqueting · Blanquerna (URL)',
-      es: '2.º año de Publicidad, Relaciones Públicas y Marketing · Blanquerna (URL)',
-      en: '2nd Year Advertising, Public Relations & Marketing · Blanquerna (URL)',
+      ca: '3r any de Publicitat, Relacions Públiques i Màrqueting · Blanquerna (URL)',
+      es: '3.er año de Publicidad, Relaciones Públicas y Marketing · Blanquerna (URL)',
+      en: '3rd Year Advertising, Public Relations & Marketing · Blanquerna (URL)',
     },
     university: 'Universitat Ramon Llull — Blanquerna',
     universityUrl: 'https://www.blanquerna.edu',
@@ -130,19 +130,19 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
     },
     aboutParagraphs: {
       ca: [
-        'Sóc la Carla Gascó Brull, estudiant de 2n any del Grau en Publicitat, Relacions Públiques i Màrqueting a la Universitat Ramon Llull — Blanquerna.',
+        'Sóc la Carla Gascó Brull, estudiant de 3r any del Grau en Publicitat, Relacions Públiques i Màrqueting a la Universitat Ramon Llull — Blanquerna.',
         'Em considero una persona responsable, puntual, eficient i amb facilitat per treballar en equip. Tinc ganes d’adquirir experiència laboral i aportar el màxim en cada projecte en què participo.',
         'Combino la meva formació universitària amb col·laboracions en comunicació i mitjans locals (com Ràdio Falset), campanyes creatives, disseny gràfic i experiència directa d’atenció al públic i docència esportiva.',
         'Estic oberta a nous reptes i motivada per continuar creixent en entorns de comunicació, màrqueting i direcció creativa.',
       ],
       es: [
-        'Soy Carla Gascó Brull, estudiante de 2.º año del Grado en Publicidad, Relaciones Públicas y Marketing en la Universitat Ramon Llull — Blanquerna.',
+        'Soy Carla Gascó Brull, estudiante de 3.er año del Grado en Publicidad, Relaciones Públicas y Marketing en la Universitat Ramon Llull — Blanquerna.',
         'Me considero una persona responsable, puntual, eficiente y con facilidad para trabajar en equipo. Tengo ganas de adquirir experiencia laboral y aportar lo máximo en cada proyecto en el que participo.',
         'Combino mi formación universitaria con colaboraciones en comunicación y medios locales (como Ràdio Falset), campañas creativas, diseño gráfico y experiencia directa en atención al público y docencia deportiva.',
         'Estoy abierta a nuevos retos y motivada para seguir creciendo en entornos de comunicación, marketing y dirección creativa.',
       ],
       en: [
-        'I am Carla Gascó Brull, a 2nd-year Advertising, Public Relations and Marketing student at Universitat Ramon Llull — Blanquerna.',
+        'I am Carla Gascó Brull, a 3rd-year Advertising, Public Relations and Marketing student at Universitat Ramon Llull — Blanquerna.',
         'I am a responsible, punctual, and collaborative person eager to gain hands-on professional experience and contribute value to every project.',
         'I combine my university studies with local media work (such as Ràdio Falset), creative campaigns, graphic design, and customer-facing and coaching experience.',
         'Open to new challenges and motivated to keep growing in marketing, communications, and creative direction.',
@@ -155,9 +155,9 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
         en: 'Blanquerna (URL) Student · Portfolio 2026',
       },
       period: {
-        ca: '2n any de Publicitat, RRPP i Màrqueting — Universitat Ramon Llull',
-        es: '2.º año de Publicidad, RRPP y Marketing — Universitat Ramon Llull',
-        en: '2nd Year Advertising, PR & Marketing — Universitat Ramon Llull',
+        ca: '3r any de Publicitat, RRPP i Màrqueting — Universitat Ramon Llull',
+        es: '3.er año de Publicidad, RRPP y Marketing — Universitat Ramon Llull',
+        en: '3rd Year Advertising, PR & Marketing — Universitat Ramon Llull',
       },
       schedule: {
         ca: 'Disponibilitat per a projectes creatius, pràctiques i col·laboracions',
@@ -1452,9 +1452,9 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
       id: 'edu-1',
       type: 'education',
       role: {
-        ca: '2n any de Publicitat, Relacions Públiques i Màrqueting',
-        es: '2.º año de Publicidad, Relaciones Públicas y Marketing',
-        en: '2nd Year: Advertising, Public Relations & Marketing',
+        ca: '3r any de Publicitat, Relacions Públiques i Màrqueting',
+        es: '3.er año de Publicidad, Relaciones Públicas y Marketing',
+        en: '3rd Year: Advertising, Public Relations & Marketing',
       },
       organization: 'Universitat Ramon Llull — Blanquerna',
       period: 'Actualment',
