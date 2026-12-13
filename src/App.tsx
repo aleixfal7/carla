@@ -13,7 +13,7 @@ import { ContactSection } from './components/ContactSection';
 import { ProjectCaseStudyModal } from './components/ProjectCaseStudyModal';
 import { PortfolioEditorModal } from './components/PortfolioEditorModal';
 
-const STORAGE_KEY = 'carla_gasco_portfolio_real_v2';
+const STORAGE_KEY = 'carla_gasco_portfolio_real_v3';
 
 export function App() {
   const [lang, setLang] = useState<Language>('ca');
@@ -114,7 +114,6 @@ export function App() {
           projects={data.projects}
           activeFolder={activeFolder}
           onChangeFolder={setActiveFolder}
-          lang={lang}
           t={t}
           onSelectProject={setSelectedProject}
           onOpenAddProject={() => {

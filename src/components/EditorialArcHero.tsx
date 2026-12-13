@@ -202,10 +202,6 @@ export function EditorialArcHero({
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     draggable={false}
                   />
-                  <div className="absolute right-3 top-3 flex items-center gap-1 rounded-full bg-white/95 px-2.5 py-1 font-mono text-[10px] font-semibold text-[#5a0616] shadow-sm">
-                    <FolderOpen className="h-3 w-3" />
-                    <span>{folder.index}</span>
-                  </div>
                 </button>
               );
             })}
@@ -339,15 +335,6 @@ export function EditorialArcHero({
 
           {/* Active Folder Preview Card synchronized with the Disc */}
           <div className="mt-8 rounded-3xl border border-[#5a0616]/15 bg-white/95 p-5 shadow-lg backdrop-blur-md">
-            <div className="flex items-center justify-between border-b border-[#5a0616]/10 pb-3">
-              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#5a0616]">
-                {t.hero.activeFolder} · {activeFolder.index} / 03
-              </span>
-              <span className="rounded-full bg-[#F8EFF1] px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#5a0616]">
-                {activeFolder.subtitle[lang]}
-              </span>
-            </div>
-
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeFolder.id}
@@ -355,17 +342,11 @@ export function EditorialArcHero({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -6 }}
                 transition={{ duration: 0.22 }}
-                className="mt-3 flex flex-col justify-between gap-4 sm:flex-row sm:items-center"
+                className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center"
               >
-                <div>
-                  <p className="font-mono text-[11px] text-[#8A1C30]">
-                    {activeFolder.badge[lang]}
-                  </p>
-                  <h2 className="mt-0.5 font-serif text-2xl font-medium text-[#5a0616]">
-                    {activeFolder.title[lang]}
-                  </h2>
-                  <p className="mt-1 text-sm text-[#6B665E]">{activeFolder.description[lang]}</p>
-                </div>
+                <h2 className="font-serif text-2xl font-medium text-[#5a0616]">
+                  {activeFolder.title[lang]}
+                </h2>
 
                 <button
                   type="button"
