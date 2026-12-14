@@ -64,9 +64,9 @@ export const DISC_FOLDERS: DiscFolderCard[] = [
     id: 'cv',
     index: '03',
     title: {
-      ca: 'Currículum Vitae',
-      es: 'Currículum Vitae',
-      en: 'Curriculum Vitae',
+      ca: 'CV',
+      es: 'CV',
+      en: 'CV',
     },
     subtitle: {
       ca: 'Trajectòria, Experiència & PDF',
@@ -1100,7 +1100,8 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
         es: '«Vivaz» + «Z» — Estética futurista, paleta vibrante y expresión libre para jóvenes de 19 a 25 años.',
         en: '“Vivaz” + “Z” — Futuristic editorial aesthetic, bold colors, and authentic Gen Z voice.',
       },
-      coverImage: '/images/cover-vibaz.svg',
+      coverImage: '/images/cover-vivaz.jpeg',
+      pdfUrl: '/treballs/files/revista-vivaz.pdf',
       accentColor: '#5a0616',
       tags: ['Revista Editorial', 'Generació Z', 'Blanquerna'],
       subSections: {
@@ -1145,7 +1146,7 @@ export const DEFAULT_PORTFOLIO_DATA: PortfolioData = {
           id: 'vib-1',
           title: { ca: 'Identitat & Portada VIBAZ', es: 'Identidad & Portada VIBAZ', en: 'VIBAZ Cover & Palette' },
           caption: { ca: 'Estètica futurista amb la paleta blau, groc, taronja i verd.', es: 'Estética futurista con la paleta azul, amarillo, naranja y verde.', en: 'Futuristic Gen-Z layout in blue, yellow, orange, and green.' },
-          image: '/images/cover-vibaz.svg',
+          image: '/images/cover-vivaz.jpeg',
         },
       ],
     },
